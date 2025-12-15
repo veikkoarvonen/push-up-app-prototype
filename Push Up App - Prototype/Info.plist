@@ -4,9 +4,9 @@
 <dict>
 	<key>UIAppFonts</key>
 	<array>
-		<string>SFPRODISPLAYREGULAR</string>
-		<string>SFPRODISPLAYBOLD</string>
-		<string>SFPRODISPLAYMEDIUM</string>
+		<string>SFPRODISPLAYREGULAR.OTF</string>
+		<string>SFPRODISPLAYBOLD.OTF</string>
+		<string>SFPRODISPLAYMEDIUM.OTF</string>
 	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>

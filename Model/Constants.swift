@@ -15,4 +15,12 @@ struct C {
         static let white = "white"
     }
     
+    struct fonts {
+        static let bold = "SFProDisplay-Bold"
+        static let medium = "SFProDisplay-Medium"
+        static let regular = "SFProDisplay-Regular"
+    }
+    
+    static let testUIwithColors: Bool = false
+    
 }

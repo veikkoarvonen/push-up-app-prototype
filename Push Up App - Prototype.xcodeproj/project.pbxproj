@@ -29,11 +29,6 @@
 			path = "Push Up App - Prototype";
 			sourceTree = "<group>";
 		};
-		B6DCEC1C2EF036FF00648422 /* Model */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Model;
-			sourceTree = "<group>";
-		};
 		B6DCEC1D2EF0370F00648422 /* Control */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Control;
@@ -42,6 +37,11 @@
 		B6DCEC632EF039F500648422 /* Fonts */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Fonts;
+			sourceTree = "<group>";
+		};
+		B6DCECAD2EF0489000648422 /* Model */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -60,9 +60,9 @@
 		B6DCEBF82EF0369700648422 = {
 			isa = PBXGroup;
 			children = (
-				B6DCEC1C2EF036FF00648422 /* Model */,
 				B6DCEC032EF0369700648422 /* Push Up App - Prototype */,
 				B6DCEC022EF0369700648422 /* Products */,
+				B6DCECAD2EF0489000648422 /* Model */,
 				B6DCEC1D2EF0370F00648422 /* Control */,
 				B6DCEC632EF039F500648422 /* Fonts */,
 			);
@@ -93,9 +93,9 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6DCEC032EF0369700648422 /* Push Up App - Prototype */,
-				B6DCEC1C2EF036FF00648422 /* Model */,
 				B6DCEC1D2EF0370F00648422 /* Control */,
 				B6DCEC632EF039F500648422 /* Fonts */,
+				B6DCECAD2EF0489000648422 /* Model */,
 			);
 			name = "Push Up App - Prototype";
 			packageProductDependencies = (
@@ -174,6 +174,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -206,6 +207,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
