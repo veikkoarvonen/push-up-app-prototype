@@ -29,6 +29,16 @@
 			path = "Push Up App - Prototype";
 			sourceTree = "<group>";
 		};
+		B6DCEC1C2EF036FF00648422 /* Model */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B6DCEC1D2EF0370F00648422 /* Control */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Control;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,8 +55,10 @@
 		B6DCEBF82EF0369700648422 = {
 			isa = PBXGroup;
 			children = (
+				B6DCEC1C2EF036FF00648422 /* Model */,
 				B6DCEC032EF0369700648422 /* Push Up App - Prototype */,
 				B6DCEC022EF0369700648422 /* Products */,
+				B6DCEC1D2EF0370F00648422 /* Control */,
 			);
 			sourceTree = "<group>";
 		};
@@ -75,6 +87,8 @@
 			);
 			fileSystemSynchronizedGroups = (
 				B6DCEC032EF0369700648422 /* Push Up App - Prototype */,
+				B6DCEC1C2EF036FF00648422 /* Model */,
+				B6DCEC1D2EF0370F00648422 /* Control */,
 			);
 			name = "Push Up App - Prototype";
 			packageProductDependencies = (
@@ -158,7 +172,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "pushupappprototype.Push-Up-App---Prototype";
+				PRODUCT_BUNDLE_IDENTIFIER = pushupappprototype;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -190,7 +204,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "pushupappprototype.Push-Up-App---Prototype";
+				PRODUCT_BUNDLE_IDENTIFIER = pushupappprototype;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
