@@ -39,6 +39,11 @@
 			path = Control;
 			sourceTree = "<group>";
 		};
+		B6DCEC632EF039F500648422 /* Fonts */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fonts;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +64,7 @@
 				B6DCEC032EF0369700648422 /* Push Up App - Prototype */,
 				B6DCEC022EF0369700648422 /* Products */,
 				B6DCEC1D2EF0370F00648422 /* Control */,
+				B6DCEC632EF039F500648422 /* Fonts */,
 			);
 			sourceTree = "<group>";
 		};
@@ -89,6 +95,7 @@
 				B6DCEC032EF0369700648422 /* Push Up App - Prototype */,
 				B6DCEC1C2EF036FF00648422 /* Model */,
 				B6DCEC1D2EF0370F00648422 /* Control */,
+				B6DCEC632EF039F500648422 /* Fonts */,
 			);
 			name = "Push Up App - Prototype";
 			packageProductDependencies = (
