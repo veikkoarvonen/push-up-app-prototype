@@ -8,10 +8,15 @@
 import UIKit
 
 class MainVC: UIViewController {
+    @IBOutlet weak var bottomBlackView: UIView!
+    @IBOutlet weak var tokenImageVIew: UIImageView!
+    @IBOutlet weak var nineDotsImageView: UIImageView!
+    @IBOutlet weak var gearImageView: UIImageView!
+    @IBOutlet weak var dailyAvgCounterLabel: UILabel!
+    @IBOutlet weak var growthLabel: UILabel!
+    @IBOutlet weak var centerView: UIView!
     
     var hasSetUI: Bool = false
-    var bottomViewComps: BottomViewComponents!
-    let camera = CameraManager()
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -23,20 +28,20 @@ class MainVC: UIViewController {
             setUpUI()
         }
     }
-    
-    @objc func handleSettingsTap() {
+
+    @objc func handleTokenTap() {
         //Open settings area (This will be done later)
-        print("Settings tapped")
+        print("Token tapped")
     }
     
-    @objc func handleCameraTap() {
+    @objc func handleNinedotTap() {
         //Open camera for push ups
-        
+        print("Nine dots tapped")
     }
     
-    @objc func handleStartTap() {
+    @objc func handleGearTap() {
         //Start timer and notify user when the amount of compeled push ups is up
-        print("Start tapped")
+        print("Gear tapped")
     }
 
 }
@@ -47,17 +52,46 @@ class MainVC: UIViewController {
 extension MainVC {
     
     private func setUpUI() {
-        view.backgroundColor = UIColor(named: C.Colors.main)
         let builder = MainVCUI(viewFrame: view.frame, safeArea: view.safeAreaInsets)
         
+        bottomBlackView.layer.cornerRadius = 20
+        bottomBlackView.layer.maskedCorners = [.layerMinXMinYCorner, .layerMaxXMinYCorner]
+        bottomBlackView.layer.masksToBounds = true
+        
         //Overview Decoration
-        let oDecoration = builder.generateOverViewDecoration()
+        let oDecoration = builder.generateMainDecoration()
         view.addSubview(oDecoration)
         
         //Overview Label
         let oLabel = builder.generateMainHeader()
         view.addSubview(oLabel)
         
+        //Tap gestures
+        let tokenTap = UITapGestureRecognizer(target: self, action: #selector(handleTokenTap))
+        tokenImageVIew.isUserInteractionEnabled = true
+        tokenImageVIew.addGestureRecognizer(tokenTap)
+        
+        let ninedotTap = UITapGestureRecognizer(target: self, action: #selector(handleNinedotTap))
+        nineDotsImageView.isUserInteractionEnabled = true
+        nineDotsImageView.addGestureRecognizer(ninedotTap)
+        
+        let gearTap = UITapGestureRecognizer(target: self, action: #selector(handleGearTap))
+        gearImageView.isUserInteractionEnabled = true
+        gearImageView.addGestureRecognizer(gearTap)
+        
+        //Middle View lines
+        let lines = builder.generateLinesForCenterView(frame: centerView.frame, margin: 5.0)
+        for line in lines {
+            centerView.addSubview(line)
+        }
+        
+        let columns = builder.generateColumsForCenterView(frame: centerView.frame, margin: 5.0)
+        for column in columns {
+            centerView.addSubview(column.container)
+        }
+        
+  
+/*
         //Bottom black view
         let bView = builder.generateBottomBlackView()
         view.addSubview(bView.container)
@@ -74,6 +108,7 @@ extension MainVC {
         let startTap = UITapGestureRecognizer(target: self, action: #selector(handleStartTap))
         bView.startButtonlabel.isUserInteractionEnabled = true
         bView.startButtonlabel.addGestureRecognizer(startTap)
+ */
         
     }
     

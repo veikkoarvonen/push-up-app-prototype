@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24412" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="TJB-jF-Xa5">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24405"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
+    <customFonts key="customFonts">
+        <array key="SFPRODISPLAYBOLD.OTF">
+            <string>SFProDisplay-Bold</string>
+        </array>
+    </customFonts>
     <scenes>
         <!--MainVC-->
         <scene sceneID="tne-QT-ifu">
@@ -15,18 +21,219 @@
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gBM-h3-3I9">
+                                <rect key="frame" x="35" y="534" width="323" height="250"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="25" translatesAutoresizingMaskIntoConstraints="NO" id="MEA-hs-TSh">
+                                        <rect key="frame" x="5" y="195" width="313" height="50"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="tokenWhite" translatesAutoresizingMaskIntoConstraints="NO" id="NLn-hx-40R">
+                                                <rect key="frame" x="0.0" y="0.0" width="87.666666666666671" height="50"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="nineDots" translatesAutoresizingMaskIntoConstraints="NO" id="TLs-Np-6yJ">
+                                                <rect key="frame" x="112.66666666666666" y="0.0" width="87.666666666666657" height="50"/>
+                                            </imageView>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="gear" translatesAutoresizingMaskIntoConstraints="NO" id="osW-78-ocx">
+                                                <rect key="frame" x="225.33333333333329" y="0.0" width="87.666666666666657" height="50"/>
+                                            </imageView>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="VjF-Ft-BsU"/>
+                                        </constraints>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="109" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ptN-hW-pRy">
+                                        <rect key="frame" x="5" y="50" width="313" height="55"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="55" id="ZRq-EN-M99"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="50"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Daily Average" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oM6-qa-60L">
+                                        <rect key="frame" x="99.333333333333343" y="110" width="124.66666666666666" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="HZq-7B-sCJ"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="20"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="+12%" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mSj-b6-OXF">
+                                        <rect key="frame" x="5" y="110" width="89.333333333333329" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="btK-Ds-xld"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="20"/>
+                                        <color key="textColor" systemColor="systemGreenColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" name="black"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="ptN-hW-pRy" secondAttribute="trailing" constant="5" id="2ge-eF-6xq"/>
+                                    <constraint firstItem="ptN-hW-pRy" firstAttribute="leading" secondItem="gBM-h3-3I9" secondAttribute="leading" constant="5" id="3cy-Oy-1pt"/>
+                                    <constraint firstItem="mSj-b6-OXF" firstAttribute="top" secondItem="ptN-hW-pRy" secondAttribute="bottom" constant="5" id="9Dp-mO-Jt7"/>
+                                    <constraint firstItem="oM6-qa-60L" firstAttribute="leading" secondItem="mSj-b6-OXF" secondAttribute="trailing" constant="5" id="FdN-Ww-3H8"/>
+                                    <constraint firstItem="ptN-hW-pRy" firstAttribute="top" secondItem="gBM-h3-3I9" secondAttribute="top" constant="50" id="JCo-Tr-So6"/>
+                                    <constraint firstAttribute="bottom" secondItem="MEA-hs-TSh" secondAttribute="bottom" constant="5" id="JFK-bs-TQd"/>
+                                    <constraint firstItem="oM6-qa-60L" firstAttribute="centerX" secondItem="gBM-h3-3I9" secondAttribute="centerX" id="NaC-Tj-qwo"/>
+                                    <constraint firstAttribute="height" constant="250" id="TCr-2t-3bf"/>
+                                    <constraint firstItem="mSj-b6-OXF" firstAttribute="leading" secondItem="gBM-h3-3I9" secondAttribute="leading" constant="5" id="fAy-pc-Vwo"/>
+                                    <constraint firstItem="oM6-qa-60L" firstAttribute="top" secondItem="ptN-hW-pRy" secondAttribute="bottom" constant="5" id="lLo-fT-dPI"/>
+                                    <constraint firstAttribute="trailing" secondItem="MEA-hs-TSh" secondAttribute="trailing" constant="5" id="qbt-3U-Vd1"/>
+                                    <constraint firstItem="MEA-hs-TSh" firstAttribute="leading" secondItem="gBM-h3-3I9" secondAttribute="leading" constant="5" id="us8-t1-Ebt"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="V3G-Xo-Ygd">
+                                <rect key="frame" x="35" y="784" width="323" height="68"/>
+                                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="32y-s9-e5J">
+                                <rect key="frame" x="35" y="214" width="323" height="300"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="6II-Bo-BqJ">
+                                        <rect key="frame" x="5" y="275" width="313" height="20"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mon" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pwT-D7-BIF">
+                                                <rect key="frame" x="0.0" y="0.0" width="44.666666666666664" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tue" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JKs-W9-gzA">
+                                                <rect key="frame" x="44.666666666666671" y="0.0" width="44.666666666666671" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Wed" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6Rs-ra-eb1">
+                                                <rect key="frame" x="89.333333333333343" y="0.0" width="44.666666666666657" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Thu" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gCI-y2-nT8">
+                                                <rect key="frame" x="134" y="0.0" width="45" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fri" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QAs-XC-9Ud">
+                                                <rect key="frame" x="179" y="0.0" width="44.666666666666657" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sat" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3Hv-0f-IEZ">
+                                                <rect key="frame" x="223.66666666666669" y="0.0" width="44.666666666666686" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sun" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eiS-vI-IC5">
+                                                <rect key="frame" x="268.33333333333331" y="0.0" width="44.666666666666686" height="20"/>
+                                                <fontDescription key="fontDescription" name="SFProDisplay-Bold" family="SF Pro Display" pointSize="15"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20" id="NF9-lv-Gs0"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="6II-Bo-BqJ" firstAttribute="leading" secondItem="32y-s9-e5J" secondAttribute="leading" constant="5" id="10b-OY-fRa"/>
+                                    <constraint firstAttribute="trailing" secondItem="6II-Bo-BqJ" secondAttribute="trailing" constant="5" id="8Uw-hM-WW1"/>
+                                    <constraint firstAttribute="bottom" secondItem="6II-Bo-BqJ" secondAttribute="bottom" constant="5" id="eLz-0E-BKY"/>
+                                    <constraint firstAttribute="height" constant="300" id="vi4-ge-jCz"/>
+                                </constraints>
+                            </view>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
-                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <color key="backgroundColor" name="mainColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="gBM-h3-3I9" secondAttribute="bottom" id="BAb-aJ-qOU"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="gBM-h3-3I9" secondAttribute="trailing" constant="35" id="Fpt-Dk-wfM"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="32y-s9-e5J" secondAttribute="trailing" constant="35" id="TjZ-Gn-by4"/>
+                            <constraint firstItem="gBM-h3-3I9" firstAttribute="top" secondItem="32y-s9-e5J" secondAttribute="bottom" constant="20" id="U5p-pl-Ja5"/>
+                            <constraint firstItem="gBM-h3-3I9" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="35" id="VkO-c7-pgw"/>
+                            <constraint firstItem="V3G-Xo-Ygd" firstAttribute="top" secondItem="gBM-h3-3I9" secondAttribute="bottom" id="hGJ-4U-lbU"/>
+                            <constraint firstItem="32y-s9-e5J" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="35" id="hUp-vr-Up0"/>
+                            <constraint firstItem="V3G-Xo-Ygd" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="35" id="sGC-W7-Lx2"/>
+                            <constraint firstAttribute="bottom" secondItem="V3G-Xo-Ygd" secondAttribute="bottom" id="uh1-jk-yz4"/>
+                            <constraint firstAttribute="trailing" secondItem="V3G-Xo-Ygd" secondAttribute="trailing" constant="35" id="y00-zv-RDq"/>
+                        </constraints>
                     </view>
+                    <navigationItem key="navigationItem" id="ZDr-fH-stl"/>
+                    <connections>
+                        <outlet property="bottomBlackView" destination="gBM-h3-3I9" id="1Sv-YI-ICE"/>
+                        <outlet property="centerView" destination="32y-s9-e5J" id="aIi-c8-aKr"/>
+                        <outlet property="dailyAvgCounterLabel" destination="ptN-hW-pRy" id="ggj-c0-9vG"/>
+                        <outlet property="gearImageView" destination="osW-78-ocx" id="8h2-FI-yo2"/>
+                        <outlet property="growthLabel" destination="mSj-b6-OXF" id="Kvn-m0-Ibr"/>
+                        <outlet property="nineDotsImageView" destination="TLs-Np-6yJ" id="3jl-rm-BlH"/>
+                        <outlet property="tokenImageVIew" destination="NLn-hx-40R" id="IJk-LL-wB3"/>
+                        <segue destination="he8-TM-jbe" kind="show" identifier="startToSettings" id="ftK-mP-TX8"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="139" y="131"/>
+            <point key="canvasLocation" x="1064.885496183206" y="130.98591549295776"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="oUj-q2-pEJ">
+            <objects>
+                <viewController id="he8-TM-jbe" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="IWT-LC-Itv">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="9FN-ai-h1V"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="Pdt-hK-p7A"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="sws-cv-Y70" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1994.6564885496182" y="-20.422535211267608"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="8ky-l0-kE4">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="TJB-jF-Xa5" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="kz9-sD-doT">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="F8u-vj-XzR"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5IR-Bq-eYw" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="138.1679389312977" y="130.98591549295776"/>
         </scene>
     </scenes>
     <resources>
+        <image name="gear" width="500" height="500"/>
+        <image name="nineDots" width="500" height="500"/>
+        <image name="tokenWhite" width="500" height="500"/>
+        <namedColor name="black">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="mainColor">
+            <color red="0.65098039215686276" green="0.070588235294117646" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
