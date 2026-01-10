@@ -11,7 +11,7 @@ struct C {
     
     struct Colors {
         static let main = "mainColor"
-        static let black = "black"
+        static let black = "brandBlack"
         static let white = "white"
     }
     

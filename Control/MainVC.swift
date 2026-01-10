@@ -37,11 +37,13 @@ class MainVC: UIViewController {
     @objc func handleNinedotTap() {
         //Open camera for push ups
         print("Nine dots tapped")
+        performSegue(withIdentifier: "startToApps", sender: self)
     }
     
     @objc func handleGearTap() {
         //Start timer and notify user when the amount of compeled push ups is up
         print("Gear tapped")
+        performSegue(withIdentifier: "startToSettings", sender: self)
     }
 
 }
